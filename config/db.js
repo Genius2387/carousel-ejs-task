@@ -2,7 +2,7 @@ const mongoose = require("mongoose");
 const connection = async () => {
   try {
     await mongoose.connect(
-      "mongodb+srv://vishwajitmavalankar54339_db_user:Vishwajit2001@cluster0.wzlsd79.mongodb.net/CourselDB",
+      "mongodb+srv://geniuswaghamare_db_user:gvw505050@cluster0.2onjqwi.mongodb.net/",
     );
     console.log("Database connected successfully!");
     console.log(mongoose.connection.readyState);
